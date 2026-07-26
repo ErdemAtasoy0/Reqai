@@ -8,9 +8,12 @@
 		<version>4.0.7</version>
 		<relativePath/> </parent>
 	<groupId>com.company</groupId>
-	<artifactId>reqai</artifactId>
+	<artifactId>reqai-backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
+
+	<!-- İŞTE BURASI DÜZELTİLDİ -->
+	<name>reqai-backend</name>
+
 	<description/>
 	<url/>
 	<licenses>
